@@ -54,15 +54,7 @@ Requirements
 
 ## Deploy
 
-    Log into the BioGears AWS account at https://673713466232.signin.aws.amazon.com/console 
-    Navigate to the S3 console
-    Open the biogearsengine.com bucket
-    Navigate to showcase
-    Click upload
-    Add the contents of the www_dataplayer/dist folder
-        Be sure to give the objects public read access
-        Note that the scenario_list.json file is not included. If the scenario list needs to be updated, see the instructions for adding new scenarios below.
-
+   
 ## Adding New Scenarios
 ### Convert the data files and log files
 
@@ -80,15 +72,6 @@ Requirements
 
     The converted files will be in the outputs folder
 
-### Upload the converted files to S3
-
-    Log into the BioGears AWS account at https://673713466232.signin.aws.amazon.com/console 
-    Navigate to the S3 console
-    Open the biogearsengine.com bucket
-    Navigate to showcase/scenarios
-    Click upload
-    Add the new scenario -datafile.json and -logfile.json files
-        Be sure to give the objects public read access
 
 ### Update the scenario list in the player
 
